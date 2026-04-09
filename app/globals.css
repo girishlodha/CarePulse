@@ -13,6 +13,7 @@
 
   .remove-scrollbar::-webkit-scrollbar-track {
     background: transparent;
+    
   }
 
   .remove-scrollbar::-webkit-scrollbar-thumb {
